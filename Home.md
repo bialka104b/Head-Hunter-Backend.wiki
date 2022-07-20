@@ -9,7 +9,7 @@ Mając w projekcie plik tslint.json zwróć uwagę na za komentowanie sobie w ni
 ```
 z uwagi na to że WebStorm i VScode inaczej interpretują ta sama właściwość
 
-<a href="https://git.wsiz.pl/dit/wsiz.epanel.angular/-/wikis/Configure-Visual-Studio-Code">https://git.wsiz.pl/dit/wsiz.epanel.angular/-/wikis/Configure-Visual-Studio-Code</a>
+<a href="https://github.com/bialka104b/Head-Hunter-Backend/wiki/Konfiguracja-dla-zespo%C5%82u-w-VSCode">https://github.com/bialka104b/Head-Hunter-Backend/wiki/Konfiguracja-dla-zespo%C5%82u-w-VSCode</a>
 <h1 align="center">Konfiguracja WebStorm</h1>
 <a href="https://git.wsiz.pl/dit/wsiz.epanel.angular/-/wikis/CONFIGURE-TS-LINT-WEBSTORM">https://git.wsiz.pl/dit/wsiz.epanel.angular/-/wikis/CONFIGURE-TS-LINT-WEBSTORM</a>
 
