@@ -20,7 +20,7 @@ z uwagi na to że WebStorm i VScode inaczej interpretują ta sama właściwość
 
 
 This project is under license from MIT. For more details, see the [LICENSE](LICENSE.md) file.
-Made with :heart: by <a href="https://git.wsiz.pl/mjamroz" target="_blank">mjamroz</a>
+Made with :heart: by <a href="https://github.com/bialka104b" target="_blank">mjamroz</a>
 
 
 ## :monkey: 1.Nie używamy zmiennych 'var' (dotyczy to również deklaracji w pętlach) :monkey: ##
